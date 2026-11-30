@@ -3,6 +3,48 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "functionOverloading1",
+            "request": "launch",
+            "mainClass": "functionOverloading1",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "functionOverloading",
+            "request": "launch",
+            "mainClass": "functionOverloading",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "BinomialCoefficient",
+            "request": "launch",
+            "mainClass": "BinomialCoefficient",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "FactorialOfNumberN",
+            "request": "launch",
+            "mainClass": "FactorialOfNumberN",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "ProductOfAB",
+            "request": "launch",
+            "mainClass": "ProductOfAB",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "CallByValue",
+            "request": "launch",
+            "mainClass": "CallByValue",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "SyntaxWithParameters",
             "request": "launch",
             "mainClass": "SyntaxWithParameters",
