@@ -15,7 +15,8 @@ public class functionOverloading {
     }
     public static void main(String args[]){
         System.out.println(sum(3, 5));   //function call 
-        System.out.println(sum(8, 8, 9, 7));
+        System.out.println(sum(8, 8, 9 ));
+        System.out.println(sum(3,5,4,4));
     }
     
 }
