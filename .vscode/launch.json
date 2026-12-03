@@ -3,6 +3,20 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "checkPrimeNumber",
+            "request": "launch",
+            "mainClass": "checkPrimeNumber",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "functionOverloading2",
+            "request": "launch",
+            "mainClass": "functionOverloading2",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "functionOverloading1",
             "request": "launch",
             "mainClass": "functionOverloading1",
