@@ -3,6 +3,13 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "functionExercise",
+            "request": "launch",
+            "mainClass": "functionExercise",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "Scope",
             "request": "launch",
             "mainClass": "Scope",
