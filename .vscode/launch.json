@@ -3,6 +3,20 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "HollowPattern",
+            "request": "launch",
+            "mainClass": "HollowPattern",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "HollowPattern",
+            "request": "launch",
+            "mainClass": "DSA_REVISION.PatternPart_2.HollowPattern",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "functionExercise",
             "request": "launch",
             "mainClass": "functionExercise",
