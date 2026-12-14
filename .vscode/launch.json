@@ -3,6 +3,41 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "ButterflyPattern",
+            "request": "launch",
+            "mainClass": "ButterflyPattern",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "ZeroOneTriangle",
+            "request": "launch",
+            "mainClass": "ZeroOneTriangle",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "FloydsTriangle",
+            "request": "launch",
+            "mainClass": "FloydsTriangle",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "InvertedHalfPyramidWithNumber",
+            "request": "launch",
+            "mainClass": "InvertedHalfPyramidWithNumber",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "InvertedRotatetedHalfPyramid",
+            "request": "launch",
+            "mainClass": "InvertedRotatetedHalfPyramid",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "HollowPattern",
             "request": "launch",
             "mainClass": "HollowPattern",
