@@ -3,6 +3,13 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "PrintSubArray",
+            "request": "launch",
+            "mainClass": "PrintSubArray",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "PairsAnArrauy",
             "request": "launch",
             "mainClass": "PairsAnArrauy",

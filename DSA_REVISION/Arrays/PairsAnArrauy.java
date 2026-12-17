@@ -18,3 +18,7 @@ public class PairsAnArrauy {
         PrintPairs(numbers);
     }
 }
+
+
+
+//for Total Pairs = n(n-1)/2;
