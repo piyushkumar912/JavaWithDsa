@@ -3,6 +3,20 @@
 	"configurations": [
         {
             "type": "java",
+            "name": "TrappingRainWater",
+            "request": "launch",
+            "mainClass": "TrappingRainWater",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
+            "name": "MaxsSubArraySum",
+            "request": "launch",
+            "mainClass": "MaxsSubArraySum",
+            "projectName": "JavaWithDsa_4ec6a0d7"
+        },
+        {
+            "type": "java",
             "name": "PrintSubArray",
             "request": "launch",
             "mainClass": "PrintSubArray",
