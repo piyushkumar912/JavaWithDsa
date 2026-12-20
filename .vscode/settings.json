@@ -1,7 +1,17 @@
 {
-    "java.debug.settings.onBuildFailureProceed": true,
-    "java.dependency.syncWithFolderExplorer": false,
-    "fileas.exclude": {
-        "**/*.class": true
+    "java.project.sourcePaths": [
+        "CurrentDSA"
+    ]
+}
+
+{
+    "java.project.sourcePaths": [
+        "."
+    ]
+}
+
+public class pattern8 {
+    public static void main(String[] args) {
+        System.out.println("Hello Java");
     }
 }
