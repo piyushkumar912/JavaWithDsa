@@ -1,495 +1,502 @@
 {
-	"version": "0.2.0",
-	"configurations": [
-        {
-            "type": "java",
-            "name": "BubbleSort",
-            "request": "launch",
-            "mainClass": "BubbleSort",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "BuySellStock",
-            "request": "launch",
-            "mainClass": "BuySellStock",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "TrappingRainWater",
-            "request": "launch",
-            "mainClass": "TrappingRainWater",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "MaxsSubArraySum",
-            "request": "launch",
-            "mainClass": "MaxsSubArraySum",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "PrintSubArray",
-            "request": "launch",
-            "mainClass": "PrintSubArray",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "PairsAnArrauy",
-            "request": "launch",
-            "mainClass": "PairsAnArrauy",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ReverseAnArray",
-            "request": "launch",
-            "mainClass": "ReverseAnArray",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "BinarySearch",
-            "request": "launch",
-            "mainClass": "BinarySearch",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "SmallestNumber",
-            "request": "launch",
-            "mainClass": "SmallestNumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "LargestNumber",
-            "request": "launch",
-            "mainClass": "LargestNumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "LinearSearch",
-            "request": "launch",
-            "mainClass": "LinearSearch",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "DiamondPattern",
-            "request": "launch",
-            "mainClass": "DiamondPattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "HollowRhombus",
-            "request": "launch",
-            "mainClass": "HollowRhombus",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "SolidRhombus",
-            "request": "launch",
-            "mainClass": "SolidRhombus",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ButterflyPattern",
-            "request": "launch",
-            "mainClass": "ButterflyPattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ZeroOneTriangle",
-            "request": "launch",
-            "mainClass": "ZeroOneTriangle",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "FloydsTriangle",
-            "request": "launch",
-            "mainClass": "FloydsTriangle",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "InvertedHalfPyramidWithNumber",
-            "request": "launch",
-            "mainClass": "InvertedHalfPyramidWithNumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "InvertedRotatetedHalfPyramid",
-            "request": "launch",
-            "mainClass": "InvertedRotatetedHalfPyramid",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "HollowPattern",
-            "request": "launch",
-            "mainClass": "HollowPattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "HollowPattern",
-            "request": "launch",
-            "mainClass": "DSA_REVISION.PatternPart_2.HollowPattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "functionExercise",
-            "request": "launch",
-            "mainClass": "functionExercise",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "Scope",
-            "request": "launch",
-            "mainClass": "Scope",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "DecimalToBinary",
-            "request": "launch",
-            "mainClass": "DecimalToBinary",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "BinaryToDecimal",
-            "request": "launch",
-            "mainClass": "BinaryToDecimal",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "checkPrimeNumber",
-            "request": "launch",
-            "mainClass": "checkPrimeNumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "functionOverloading2",
-            "request": "launch",
-            "mainClass": "functionOverloading2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "functionOverloading1",
-            "request": "launch",
-            "mainClass": "functionOverloading1",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "functionOverloading",
-            "request": "launch",
-            "mainClass": "functionOverloading",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "BinomialCoefficient",
-            "request": "launch",
-            "mainClass": "BinomialCoefficient",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "FactorialOfNumberN",
-            "request": "launch",
-            "mainClass": "FactorialOfNumberN",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ProductOfAB",
-            "request": "launch",
-            "mainClass": "ProductOfAB",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "CallByValue",
-            "request": "launch",
-            "mainClass": "CallByValue",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "SyntaxWithParameters",
-            "request": "launch",
-            "mainClass": "SyntaxWithParameters",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "SyntaxCodeFunctions",
-            "request": "launch",
-            "mainClass": "SyntaxCodeFunctions",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "CharacterPattern",
-            "request": "launch",
-            "mainClass": "CharacterPattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "HalfPyramid",
-            "request": "launch",
-            "mainClass": "HalfPyramid",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "InvertedStarPattern",
-            "request": "launch",
-            "mainClass": "InvertedStarPattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "CheckNumberPrimeOrNot",
-            "request": "launch",
-            "mainClass": "CheckNumberPrimeOrNot",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ContinueStatements2",
-            "request": "launch",
-            "mainClass": "ContinueStatements2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ContinueStatements",
-            "request": "launch",
-            "mainClass": "ContinueStatements",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "BreakStatements2",
-            "request": "launch",
-            "mainClass": "BreakStatements2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "BreakStatements",
-            "request": "launch",
-            "mainClass": "BreakStatements",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "dowhileLoop",
-            "request": "launch",
-            "mainClass": "dowhileLoop",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ReverseOfNumber2",
-            "request": "launch",
-            "mainClass": "ReverseOfNumber2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "IncomeTaxCalculator",
-            "request": "launch",
-            "mainClass": "IncomeTaxCalculator",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "SwitchStatements",
-            "request": "launch",
-            "mainClass": "SwitchStatements",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "TernaryOperators",
-            "request": "launch",
-            "mainClass": "TernaryOperators",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ReverseOfNumber",
-            "request": "launch",
-            "mainClass": "ReverseOfNumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "SquarePattern",
-            "request": "launch",
-            "mainClass": "SquarePattern",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ForLoop",
-            "request": "launch",
-            "mainClass": "ForLoop",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "Loop3",
-            "request": "launch",
-            "mainClass": "Loop3",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "While2",
-            "request": "launch",
-            "mainClass": "While2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "While1",
-            "request": "launch",
-            "mainClass": "While1",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "While",
-            "request": "launch",
-            "mainClass": "While",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "While",
-            "request": "launch",
-            "mainClass": "DSA_REVISION.Loop.While",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "function",
-            "request": "launch",
-            "mainClass": "function",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "function2",
-            "request": "launch",
-            "mainClass": "function2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "function1",
-            "request": "launch",
-            "mainClass": "function1",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "Main28",
-            "request": "launch",
-            "mainClass": "Main28",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "arr",
-            "request": "launch",
-            "mainClass": "arr",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "fibonaccinumber",
-            "request": "launch",
-            "mainClass": "fibonaccinumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "uglynumber",
-            "request": "launch",
-            "mainClass": "uglynumber",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "oop2",
-            "request": "launch",
-            "mainClass": "oop2",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "oop1",
-            "request": "launch",
-            "mainClass": "oop1",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "oops",
-            "request": "launch",
-            "mainClass": "oops",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "abstraction1",
-            "request": "launch",
-            "mainClass": "abstraction1",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "ConditionalPractice",
-            "request": "launch",
-            "mainClass": "ConditionalPractice",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "type": "java",
-            "name": "Main",
-            "request": "launch",
-            "mainClass": "Main",
-            "projectName": "JavaWithDsa_4ec6a0d7"
-        },
-        {
-            "name": "Launch current file",
-            "type": "java",
-            "request": "launch",
-            "mainClass": "${file}",
-            "cwd": "${workspaceFolder}"
-        }
-    ]
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SelectionSort",
+      "request": "launch",
+      "mainClass": "SelectionSort",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BubbleSort",
+      "request": "launch",
+      "mainClass": "BubbleSort",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BuySellStock",
+      "request": "launch",
+      "mainClass": "BuySellStock",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "TrappingRainWater",
+      "request": "launch",
+      "mainClass": "TrappingRainWater",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "MaxsSubArraySum",
+      "request": "launch",
+      "mainClass": "MaxsSubArraySum",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "PrintSubArray",
+      "request": "launch",
+      "mainClass": "PrintSubArray",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "PairsAnArrauy",
+      "request": "launch",
+      "mainClass": "PairsAnArrauy",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ReverseAnArray",
+      "request": "launch",
+      "mainClass": "ReverseAnArray",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearch",
+      "request": "launch",
+      "mainClass": "BinarySearch",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "SmallestNumber",
+      "request": "launch",
+      "mainClass": "SmallestNumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "LargestNumber",
+      "request": "launch",
+      "mainClass": "LargestNumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "LinearSearch",
+      "request": "launch",
+      "mainClass": "LinearSearch",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "DiamondPattern",
+      "request": "launch",
+      "mainClass": "DiamondPattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "HollowRhombus",
+      "request": "launch",
+      "mainClass": "HollowRhombus",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "SolidRhombus",
+      "request": "launch",
+      "mainClass": "SolidRhombus",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ButterflyPattern",
+      "request": "launch",
+      "mainClass": "ButterflyPattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ZeroOneTriangle",
+      "request": "launch",
+      "mainClass": "ZeroOneTriangle",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "FloydsTriangle",
+      "request": "launch",
+      "mainClass": "FloydsTriangle",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "InvertedHalfPyramidWithNumber",
+      "request": "launch",
+      "mainClass": "InvertedHalfPyramidWithNumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "InvertedRotatetedHalfPyramid",
+      "request": "launch",
+      "mainClass": "InvertedRotatetedHalfPyramid",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "HollowPattern",
+      "request": "launch",
+      "mainClass": "HollowPattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "HollowPattern",
+      "request": "launch",
+      "mainClass": "DSA_REVISION.PatternPart_2.HollowPattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "functionExercise",
+      "request": "launch",
+      "mainClass": "functionExercise",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "Scope",
+      "request": "launch",
+      "mainClass": "Scope",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "DecimalToBinary",
+      "request": "launch",
+      "mainClass": "DecimalToBinary",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BinaryToDecimal",
+      "request": "launch",
+      "mainClass": "BinaryToDecimal",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "checkPrimeNumber",
+      "request": "launch",
+      "mainClass": "checkPrimeNumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "functionOverloading2",
+      "request": "launch",
+      "mainClass": "functionOverloading2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "functionOverloading1",
+      "request": "launch",
+      "mainClass": "functionOverloading1",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "functionOverloading",
+      "request": "launch",
+      "mainClass": "functionOverloading",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BinomialCoefficient",
+      "request": "launch",
+      "mainClass": "BinomialCoefficient",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "FactorialOfNumberN",
+      "request": "launch",
+      "mainClass": "FactorialOfNumberN",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ProductOfAB",
+      "request": "launch",
+      "mainClass": "ProductOfAB",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "CallByValue",
+      "request": "launch",
+      "mainClass": "CallByValue",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "SyntaxWithParameters",
+      "request": "launch",
+      "mainClass": "SyntaxWithParameters",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "SyntaxCodeFunctions",
+      "request": "launch",
+      "mainClass": "SyntaxCodeFunctions",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "CharacterPattern",
+      "request": "launch",
+      "mainClass": "CharacterPattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "HalfPyramid",
+      "request": "launch",
+      "mainClass": "HalfPyramid",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "InvertedStarPattern",
+      "request": "launch",
+      "mainClass": "InvertedStarPattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "CheckNumberPrimeOrNot",
+      "request": "launch",
+      "mainClass": "CheckNumberPrimeOrNot",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ContinueStatements2",
+      "request": "launch",
+      "mainClass": "ContinueStatements2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ContinueStatements",
+      "request": "launch",
+      "mainClass": "ContinueStatements",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BreakStatements2",
+      "request": "launch",
+      "mainClass": "BreakStatements2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "BreakStatements",
+      "request": "launch",
+      "mainClass": "BreakStatements",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "dowhileLoop",
+      "request": "launch",
+      "mainClass": "dowhileLoop",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ReverseOfNumber2",
+      "request": "launch",
+      "mainClass": "ReverseOfNumber2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "IncomeTaxCalculator",
+      "request": "launch",
+      "mainClass": "IncomeTaxCalculator",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "SwitchStatements",
+      "request": "launch",
+      "mainClass": "SwitchStatements",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "TernaryOperators",
+      "request": "launch",
+      "mainClass": "TernaryOperators",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ReverseOfNumber",
+      "request": "launch",
+      "mainClass": "ReverseOfNumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "SquarePattern",
+      "request": "launch",
+      "mainClass": "SquarePattern",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ForLoop",
+      "request": "launch",
+      "mainClass": "ForLoop",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "Loop3",
+      "request": "launch",
+      "mainClass": "Loop3",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "While2",
+      "request": "launch",
+      "mainClass": "While2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "While1",
+      "request": "launch",
+      "mainClass": "While1",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "While",
+      "request": "launch",
+      "mainClass": "While",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "While",
+      "request": "launch",
+      "mainClass": "DSA_REVISION.Loop.While",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "function",
+      "request": "launch",
+      "mainClass": "function",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "function2",
+      "request": "launch",
+      "mainClass": "function2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "function1",
+      "request": "launch",
+      "mainClass": "function1",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "Main28",
+      "request": "launch",
+      "mainClass": "Main28",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "arr",
+      "request": "launch",
+      "mainClass": "arr",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "fibonaccinumber",
+      "request": "launch",
+      "mainClass": "fibonaccinumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "uglynumber",
+      "request": "launch",
+      "mainClass": "uglynumber",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "oop2",
+      "request": "launch",
+      "mainClass": "oop2",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "oop1",
+      "request": "launch",
+      "mainClass": "oop1",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "oops",
+      "request": "launch",
+      "mainClass": "oops",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "abstraction1",
+      "request": "launch",
+      "mainClass": "abstraction1",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "ConditionalPractice",
+      "request": "launch",
+      "mainClass": "ConditionalPractice",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "name": "Launch current file",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "${file}",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
 }
