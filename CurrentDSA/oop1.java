@@ -1,7 +1,5 @@
  // --> ENCAPSULATION.
  
- 
- import java.util.*;
 
 
   class Bank{

@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "CountingSort",
+      "request": "launch",
+      "mainClass": "CountingSort",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
+      "name": "InbuiltSort",
+      "request": "launch",
+      "mainClass": "InbuiltSort",
+      "projectName": "JavaWithDsa_4ec6a0d7"
+    },
+    {
+      "type": "java",
       "name": "InsertionSort",
       "request": "launch",
       "mainClass": "InsertionSort",
